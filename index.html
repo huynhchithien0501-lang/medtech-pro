@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MedTech Pro – Cung cấp thiết bị y tế chính xác, hiện đại cho cơ sở y tế và bệnh viện trên toàn quốc." />
+  <title>MedTech Pro – Thiết Bị Y Tế Hiện Đại</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚕</span>
+        <span class="logo-text">MedTech<span class="accent">Pro</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero">Trang Chủ</a>
+        <a href="#products">Sản Phẩm</a>
+        <a href="#features">Tính Năng</a>
+        <a href="#stats">Thống Kê</a>
+        <a href="#testimonials">Đánh Giá</a>
+        <a href="#contact">Liên Hệ</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">Tư Vấn Ngay</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge"><span class="pulse-dot"></span> Công nghệ y tế hàng đầu</div>
+      <h1 class="hero-title">
+        Thiết Bị Y Tế<br/>
+        <span class="gradient-text">Chính Xác & Hiện Đại</span>
+      </h1>
+      <p class="hero-sub">
+        Cung cấp giải pháp thiết bị y tế toàn diện — từ chẩn đoán hình ảnh, theo dõi bệnh nhân đến thiết bị phẫu thuật — đạt chuẩn quốc tế ISO 13485.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary btn-lg">Khám Phá Sản Phẩm</a>
+        <a href="#contact" class="btn btn-outline btn-lg">Liên Hệ Chúng Tôi</a>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">✓ ISO 13485</span>
+        <span class="tag">✓ CE Certified</span>
+        <span class="tag">✓ FDA Approved</span>
+        <span class="tag">✓ Bảo hành 5 năm</span>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Cuộn xuống</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== BRANDS ===== -->
+  <section class="brands">
+    <div class="container">
+      <p class="brands-label">Đối tác tin cậy với các tổ chức y tế hàng đầu</p>
+      <div class="brands-track">
+        <div class="brand-item">🏥 Bệnh viện Chợ Rẫy</div>
+        <div class="brand-item">🏥 Bạch Mai Hospital</div>
+        <div class="brand-item">🏥 Việt Đức Hospital</div>
+        <div class="brand-item">🏥 108 Military Hospital</div>
+        <div class="brand-item">🔬 WHO Vietnam</div>
+        <div class="brand-item">🏥 FV Hospital</div>
+        <div class="brand-item">🏥 Vinmec Health System</div>
+        <div class="brand-item">🏥 Bệnh viện Chợ Rẫy</div>
+        <div class="brand-item">🏥 Bạch Mai Hospital</div>
+        <div class="brand-item">🏥 Việt Đức Hospital</div>
+        <div class="brand-item">🏥 108 Military Hospital</div>
+        <div class="brand-item">🔬 WHO Vietnam</div>
+        <div class="brand-item">🏥 FV Hospital</div>
+        <div class="brand-item">🏥 Vinmec Health System</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Danh Mục Sản Phẩm</span>
+        <h2 class="section-title">Thiết Bị Y Tế <span class="gradient-text">Cao Cấp</span></h2>
+        <p class="section-desc">Danh mục sản phẩm đa dạng, đáp ứng mọi nhu cầu chẩn đoán và điều trị trong cơ sở y tế hiện đại.</p>
+      </div>
+
+      <div class="product-filters">
+        <button class="filter-btn active" data-filter="all">Tất Cả</button>
+        <button class="filter-btn" data-filter="imaging">Chẩn Đoán Hình Ảnh</button>
+        <button class="filter-btn" data-filter="monitoring">Theo Dõi Bệnh Nhân</button>
+        <button class="filter-btn" data-filter="surgical">Phẫu Thuật</button>
+        <button class="filter-btn" data-filter="laboratory">Xét Nghiệm</button>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+
+        <div class="product-card" data-category="imaging">
+          <div class="product-icon-wrap" style="--card-color:#0ea5e9">
+            <div class="product-icon">🧲</div>
+          </div>
+          <div class="product-badge">Bestseller</div>
+          <h3>Máy MRI 3.0T</h3>
+          <p>Hệ thống cộng hưởng từ 3.0 Tesla cho hình ảnh độ phân giải siêu cao, chẩn đoán chính xác các bệnh lý não, cột sống và khớp.</p>
+          <ul class="product-specs">
+            <li>🔹 Từ trường: 3.0 Tesla</li>
+            <li>🔹 Độ phân giải: 0.5mm isotropic</li>
+            <li>🔹 Thời gian chụp: &lt;15 phút/ca</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="imaging">
+          <div class="product-icon-wrap" style="--card-color:#8b5cf6">
+            <div class="product-icon">🔬</div>
+          </div>
+          <div class="product-badge new">Mới</div>
+          <h3>Máy CT Scan 256 Lát Cắt</h3>
+          <p>Hệ thống CT đa lớp cắt tiên tiến, chụp toàn thân chỉ trong vài giây với liều bức xạ tối thiểu và hình ảnh 3D rõ nét.</p>
+          <ul class="product-specs">
+            <li>🔹 256 lát cắt/vòng quay</li>
+            <li>🔹 Thời gian chụp tim: 0.27s</li>
+            <li>🔹 Dose modulation tự động</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="monitoring">
+          <div class="product-icon-wrap" style="--card-color:#10b981">
+            <div class="product-icon">❤️</div>
+          </div>
+          <h3>Monitor Đa Thông Số ICU</h3>
+          <p>Màn hình theo dõi bệnh nhân toàn diện cho đơn vị điều trị tích cực: SpO2, ECG, huyết áp động mạch xâm nhập, CO2 thở ra.</p>
+          <ul class="product-specs">
+            <li>🔹 8 thông số đồng thời</li>
+            <li>🔹 Màn hình 15" cảm ứng</li>
+            <li>🔹 Lưu trữ 96 giờ dữ liệu</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="surgical">
+          <div class="product-icon-wrap" style="--card-color:#f59e0b">
+            <div class="product-icon">🤖</div>
+          </div>
+          <div class="product-badge">Premium</div>
+          <h3>Robot Phẫu Thuật Nội Soi</h3>
+          <p>Hệ thống phẫu thuật robot thế hệ mới với cánh tay cơ học 7 bậc tự do, hỗ trợ phẫu thuật xâm lấn tối thiểu.</p>
+          <ul class="product-specs">
+            <li>🔹 7 bậc tự do chuyển động</li>
+            <li>🔹 Run tay khử 100%</li>
+            <li>🔹 Camera 4K stereo 3D</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="monitoring">
+          <div class="product-icon-wrap" style="--card-color:#ef4444">
+            <div class="product-icon">💉</div>
+          </div>
+          <h3>Máy Siêu Âm 4D</h3>
+          <p>Thiết bị siêu âm màu với chế độ 4D real-time cho sản khoa và tim mạch can thiệp, cổng USB/DICOM tích hợp.</p>
+          <ul class="product-specs">
+            <li>🔹 Doppler màu + năng lượng</li>
+            <li>🔹 Full 4D live stream</li>
+            <li>🔹 Kết nối PACS/DICOM 3.0</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="laboratory">
+          <div class="product-icon-wrap" style="--card-color:#06b6d4">
+            <div class="product-icon">🧪</div>
+          </div>
+          <div class="product-badge new">Mới</div>
+          <h3>Máy Xét Nghiệm Huyết Học</h3>
+          <p>Hệ thống phân tích huyết đồ tự động 5-part differential, năng suất 100 mẫu/giờ với độ chính xác đạt tiêu chuẩn CLSI.</p>
+          <ul class="product-specs">
+            <li>🔹 100 mẫu/giờ</li>
+            <li>🔹 5-diff WBC phân loại</li>
+            <li>🔹 CV &lt;1.5% cho RBC/Hgb</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Liên hệ báo giá</span>
+            <a href="#contact" class="btn btn-sm btn-primary">Tư Vấn</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lý Do Chọn MedTech Pro</span>
+        <h2 class="section-title">Cam Kết <span class="gradient-text">Chất Lượng</span></h2>
+      </div>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">🏅</div>
+          <h3>Chứng Nhận Quốc Tế</h3>
+          <p>Tất cả thiết bị đạt chứng nhận ISO 13485, CE Mark châu Âu và FDA Hoa Kỳ, đảm bảo an toàn và hiệu quả tuyệt đối.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔧</div>
+          <h3>Bảo Trì 24/7</h3>
+          <p>Đội ngũ kỹ thuật viên chuyên nghiệp sẵn sàng hỗ trợ 24/7, thời gian phản hồi dưới 2 giờ trong bán kính 100km.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3>Đào Tạo Chuyên Sâu</h3>
+          <p>Chương trình đào tạo bài bản cho nhân viên y tế, bao gồm lý thuyết, thực hành tại chỗ và cập nhật phiên bản mới.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🚀</div>
+          <h3>Lắp Đặt Nhanh Chóng</h3>
+          <p>Quy trình lắp đặt chuyên nghiệp, commissioning và validation đầy đủ, bàn giao đúng tiến độ cam kết.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💳</div>
+          <h3>Tài Chính Linh Hoạt</h3>
+          <p>Hỗ trợ các phương án tài chính đa dạng: mua thẳng, thuê tài chính, trả góp 0% lãi suất lên đến 36 tháng.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Bảo Hành Toàn Diện</h3>
+          <p>Chính sách bảo hành 5 năm cho linh kiện chính, bao gồm cả phụ tùng thay thế và chi phí nhân công kỹ thuật.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats" id="stats">
+    <div class="stats-bg-overlay"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag light">Con Số Ấn Tượng</span>
+        <h2 class="section-title">MedTech Pro Qua <span class="gradient-text">Các Con Số</span></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" data-target="500">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Cơ Sở Y Tế</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Năm Kinh Nghiệm</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="2000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Thiết Bị Đã Cung Cấp</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-label">Khách Hàng Hài Lòng</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Khách Hàng Nói Gì</span>
+        <h2 class="section-title">Đánh Giá <span class="gradient-text">Từ Chuyên Gia</span></h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Hệ thống MRI 3.0T mà MedTech Pro cung cấp cho bệnh viện chúng tôi có chất lượng hình ảnh vượt trội. Quy trình lắp đặt chuyên nghiệp và đội ngũ kỹ thuật hỗ trợ rất nhiệt tình."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">BS</div>
+            <div>
+              <strong>BS. Nguyễn Văn Minh</strong>
+              <span>Trưởng Khoa Chẩn Đoán Hình Ảnh – BV Chợ Rẫy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Thiết bị monitor ICU của MedTech Pro hoạt động ổn định, giao diện thân thiện. Điều tôi đánh giá cao nhất là dịch vụ bảo trì 24/7 – chưa bao giờ phải chờ quá 1 giờ để được hỗ trợ."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TS</div>
+            <div>
+              <strong>TS. Trần Thị Lan</strong>
+              <span>Trưởng Đơn Vị Hồi Sức Cấp Cứu – BV Bạch Mai</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Robot phẫu thuật được cài đặt hoàn hảo, chính xác tuyệt đối. Đội ngũ đào tạo của MedTech Pro rất chuyên nghiệp, giúp bác sĩ làm quen nhanh chóng trong thời gian ngắn."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PG</div>
+            <div>
+              <strong>PGS. Lê Quang Hùng</strong>
+              <span>Giám Đốc Trung Tâm Phẫu Thuật – BV Việt Đức</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <span class="section-tag">Liên Hệ</span>
+          <h2 class="section-title">Tư Vấn <span class="gradient-text">Miễn Phí</span></h2>
+          <p>Để lại thông tin để nhận tư vấn thiết bị y tế phù hợp với nhu cầu và ngân sách của cơ sở y tế của bạn.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Địa chỉ</strong>
+                <span>123 Đường Y Tế, Quận 5, TP. Hồ Chí Minh</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Hotline</strong>
+                <span>1800 6868 (Miễn phí – 24/7)</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>sales@medtechpro.vn</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕒</span>
+              <div>
+                <strong>Giờ làm việc</strong>
+                <span>Thứ 2 – Thứ 7: 7:30 – 17:30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Họ và Tên *</label>
+              <input type="text" id="name" name="name" placeholder="Nguyễn Văn A" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Số Điện Thoại *</label>
+              <input type="tel" id="phone" name="phone" placeholder="0901 234 567" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@benhvien.vn" />
+          </div>
+          <div class="form-group">
+            <label for="facility">Tên Cơ Sở Y Tế</label>
+            <input type="text" id="facility" name="facility" placeholder="Bệnh viện / Phòng khám..." />
+          </div>
+          <div class="form-group">
+            <label for="product">Thiết Bị Quan Tâm</label>
+            <select id="product" name="product">
+              <option value="">-- Chọn thiết bị --</option>
+              <option>Máy MRI</option>
+              <option>Máy CT Scan</option>
+              <option>Monitor ICU</option>
+              <option>Robot Phẫu Thuật</option>
+              <option>Máy Siêu Âm</option>
+              <option>Máy Xét Nghiệm</option>
+              <option>Khác</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Nội Dung / Yêu Cầu</label>
+            <textarea id="message" name="message" rows="4" placeholder="Mô tả nhu cầu của bạn..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span>Gửi Yêu Cầu Tư Vấn</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <p class="form-note">🔒 Thông tin của bạn được bảo mật tuyệt đối</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">⚕</span>
+            <span class="logo-text">MedTech<span class="accent">Pro</span></span>
+          </a>
+          <p>Đối tác y tế đáng tin cậy – cung cấp thiết bị công nghệ cao, nâng tầm chất lượng chăm sóc sức khỏe.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sản Phẩm</h4>
+          <ul>
+            <li><a href="#">Chẩn Đoán Hình Ảnh</a></li>
+            <li><a href="#">Theo Dõi Bệnh Nhân</a></li>
+            <li><a href="#">Thiết Bị Phẫu Thuật</a></li>
+            <li><a href="#">Xét Nghiệm</a></li>
+            <li><a href="#">Thiết Bị Nha Khoa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Dịch Vụ</h4>
+          <ul>
+            <li><a href="#">Tư Vấn Lắp Đặt</a></li>
+            <li><a href="#">Bảo Trì & Sửa Chữa</a></li>
+            <li><a href="#">Đào Tạo Nhân Viên</a></li>
+            <li><a href="#">Cho Thuê Thiết Bị</a></li>
+            <li><a href="#">Hiệu Chuẩn Định Kỳ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Về Chúng Tôi</h4>
+          <ul>
+            <li><a href="#">Giới Thiệu Công Ty</a></li>
+            <li><a href="#">Chứng Nhận & Giấy Phép</a></li>
+            <li><a href="#">Tin Tức Y Tế</a></li>
+            <li><a href="#">Tuyển Dụng</a></li>
+            <li><a href="#">Liên Hệ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 MedTech Pro. Tất cả quyền được bảo lưu. | <a href="#">Chính sách bảo mật</a> | <a href="#">Điều khoản sử dụng</a></p>
+        <p class="cert-badges"><span>ISO 13485</span><span>CE Mark</span><span>FDA</span><span>Bộ Y Tế VN</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Về đầu trang">↑</button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">✅ Gửi thành công! Chúng tôi sẽ liên hệ trong 24 giờ.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
